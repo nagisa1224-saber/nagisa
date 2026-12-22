@@ -1,4 +1,4 @@
-﻿# Nagisa 悬浮歌词
+# Nagisa 悬浮歌词
 
 Windows 桌面歌词叠加：QQ 音乐 / 网易云 / Spotify / 系统 SMTC 播放器通用，支持 flow 滚动样式、扫码登录、中英双语界面与自动更新。
 
